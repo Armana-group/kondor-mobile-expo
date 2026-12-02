@@ -63,7 +63,9 @@
             "deploymentTarget": "16.4"
           }
         }
-      ]
+      ],
+      "./plugins/withPodResourceDeploymentTarget",
+      "./plugins/withKondorWindowScene"
     ],
     "extra": {
       "eas": {
