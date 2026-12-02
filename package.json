@@ -78,13 +78,16 @@
   },
   "overrides": {
     "ethers": {
-      "ws": "8.21.0"
+      "ws": "8.23.0"
     },
     "metro": {
       "image-size": "2.1.0"
     },
     "@expo/cli": {
       "zod": "4.6.7"
+    },
+    "@react-native/dev-middleware": {
+      "ws": "7.5.14"
     }
   },
   "private": true
